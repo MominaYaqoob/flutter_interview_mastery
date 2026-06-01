@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Dart / Flutter (all subprojects)
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub/
+**/coverage/
+
+# Generated tooling output
+**/audit_report.json
